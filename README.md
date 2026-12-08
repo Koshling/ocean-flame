@@ -2,7 +2,7 @@
 
 A web-based firmware image editor for Snowsky Echo and Echo Mini devices. Fork of [FlameOcean](https://github.com/Losses/flame-ocean-website) with Echo (non-Mini) support.
 
-**Latest:** [ocean-flame-nu.vercel.app](https://ocean-flame-nu.vercel.app)
+**This fork:** [GitHub Pages](https://koshling.github.io/ocean-flame/) | [Upstream editor](https://ocean-flame-nu.vercel.app)
 **Legacy (Win98 UI):** [ocean-flame-legacy.vercel.app](https://ocean-flame-legacy.vercel.app)
 
 ## Features
